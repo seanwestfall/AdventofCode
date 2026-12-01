@@ -5,7 +5,7 @@ solve =
     product
     . map fst
     . take 3
-    . sortOn (snd)
+    . sortOn snd
     . map (\xs -> (head xs, length xs))
     . group
     . sort
